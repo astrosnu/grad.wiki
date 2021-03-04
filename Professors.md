@@ -9,7 +9,7 @@
 * [[구본철 Koo, Bon-Chul]] ([ADS](https://ui.adsabs.harvard.edu/search/q=author%3A%22Koo%2C%20bon-chul%22%2C%20database%3Aastronomy%2C%20property%3Arefereed&sort=date%20desc%2C%20bibcode%20desc&p_=0))
 * [[이형목 Lee, Hyung-Mok]] ([ADS](https://ui.adsabs.harvard.edu/search/?q=author%3A%22Lee%2C+Hyung-Mok%22%2C+property%3Arefereed%2C+database%3Aastronomy))
 * [[이명균 Lee, Myung-Gyoon]] ([ADS](https://ui.adsabs.harvard.edu/search/?q=author%3A%22Lee%2C+Myung-Gyoon%22%2C+property%3Arefereed%2C+database%3Aastronomy))
-* 박용선
+* [[박용선 Park, Yong-Sun]] ([ADS]())
 * 채종철
 * 임명신
 * 김웅태
