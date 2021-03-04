@@ -1,5 +1,7 @@
+# History
 * Doku: 서울대학교 천문학과 대학원 위키 개설! (2014년 3월 21일)
 * Github: 서울대학교 천문학과 대학원 위키 개설! (2021년 3월 04일)
 
-[[팀 소개|Professors]]
-[[Markdown 사용법|how to md]]
+# Contents
+* [[팀 소개|Professors]]
+* [[Markdown 사용법|how to md]]
