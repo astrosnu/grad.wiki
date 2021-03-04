@@ -28,7 +28,7 @@
 # 사진
 
 ## 교수님 홈페이지
-<img src="https://user-images.githubusercontent.com/17214293/109919134-841c1300-7cfb-11eb-8a9d-1b6589c91672.gif" alt="image" width="300"/>
+<img src="https://drive.google.com/uc?export=view&id=1FhfCkuQVeAvZ6nd8CLz35vGR4o9RSknZ" alt="image" width="300"/>
 <img src="https://user-images.githubusercontent.com/17214293/109919136-854d4000-7cfb-11eb-98a1-eea9f9f87862.gif" alt="image" width="300"/>
 
 ## 2011년 가을 한라산 가을등반
