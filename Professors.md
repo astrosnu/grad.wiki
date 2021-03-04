@@ -25,4 +25,4 @@ ADS는 ``author: "Last, First", database:astronomy, property:refereed`` 검색�
 * [[황호성 Hwang, Ho Seong]] (2021-????) ([ADS](https://ui.adsabs.harvard.edu/search/?q=author%3A%22Hwang%2C+Ho+Seong%22%2C+property%3Arefereed%2C+database%3Aastronomy))
 
 
-[모든 팀 사진 모아보기](https://drive.google.com/file/d/1Ux_aI_cPwCza7ueN14iU-Pe4UoYzIZkJ/view?usp=sharing)
+[모든 팀 사진 모아보기](https://drive.google.com/drive/folders/1UhxNcWt5I88HeJAGfS4hNRt_tC7drasP?usp=sharing)
