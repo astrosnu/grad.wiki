@@ -7,18 +7,19 @@
 
 # Professors
 
-한국어 성명, 영문 full name을 클릭하면 해당 페이지로 이동. 
+한국어 성명, 영문 full name, 재직연도. 클릭하면 해당 페이지로 이동. 
 ADS는 ``author: "Last, First", database:astronomy, property:refereed`` 검색결과 페이지. (한국인 성은 동성이 많아 다른 사람 것이 섞여있을 수 있음)
 
-* [[구본철 Koo, Bon-Chul]] ([ADS](https://ui.adsabs.harvard.edu/search/q=author%3A%22Koo%2C%20bon-chul%22%2C%20database%3Aastronomy%2C%20property%3Arefereed&sort=date%20desc%2C%20bibcode%20desc&p_=0))
-* [[이형목 Lee, Hyung-Mok]] ([ADS](https://ui.adsabs.harvard.edu/search/?q=author%3A%22Lee%2C+Hyung-Mok%22%2C+property%3Arefereed%2C+database%3Aastronomy))
-* [[이명균 Lee, Myung-Gyoon]] ([ADS](https://ui.adsabs.harvard.edu/search/?q=author%3A%22Lee%2C+Myung-Gyoon%22%2C+property%3Arefereed%2C+database%3Aastronomy))
-* [[박용선 Park, Yong-Sun]] ([ADS](https://ui.adsabs.harvard.edu/search/?q=author%3A%22park%2C+yong-sun%22%2C+property%3Arefereed%2C+database%3Aastronomy))
-* [[채종철 Chae, Jongchul]] ([ADS](https://ui.adsabs.harvard.edu/search/?q=author%3A%22chae%2C+jongchul%22%2C+property%3Arefereed%2C+database%3Aastronomy))
-* [[임명신 Im, Myungshin]] ([ADS](https://ui.adsabs.harvard.edu/search/?q=author%3A%22im%2C+myungshin%22%2C+property%3Arefereed%2C+database%3Aastronomy))
-* [[김웅태 Kim, Woong-Tae]] ([ADS](https://ui.adsabs.harvard.edu/search/?q=author%3A%22kim%2C+woong-tae%22%2C+property%3Arefereed%2C+database%3Aastronomy))
-* [[이정훈 Lee, Jounghun]] ([ADS](https://ui.adsabs.harvard.edu/search/?q=author%3A%22Lee%2C+Jounghun%22%2C+property%3Arefereed%2C+database%3Aastronomy))
-* [[우종학 Woo, Jong-Hak]] ([ADS](https://ui.adsabs.harvard.edu/search/?q=author%3A%22Woo%2C+jong-hak%22%2C+property%3Arefereed%2C+database%3Aastronomy))
-* [[이시구로 마사테루 Ishiguro, Masateru]] ([ADS](https://ui.adsabs.harvard.edu/search/?q=author%3A%22Ishiguro%2C+Masateru%22%2C+property%3Arefereed%2C+database%3Aastronomy))
-* [[트리페 사샤 Trippe, Sascha]] ([ADS](https://ui.adsabs.harvard.edu/search/?q=author%3A%22Trippe%2C+Sascha%22%2C+property%3Arefereed%2C+database%3Aastronomy))
-* [[윤성철 Yoon, Sung-Chul]] ([ADS](https://ui.adsabs.harvard.edu/search/?q=author%3A%22yoon%2C+sungchul%22%2C+property%3Arefereed%2C+database%3Aastronomy))
+* [[구본철 Koo, Bon-Chul]] (19??-20??) ([ADS](https://ui.adsabs.harvard.edu/search/q=author%3A%22Koo%2C%20bon-chul%22%2C%20database%3Aastronomy%2C%20property%3Arefereed&sort=date%20desc%2C%20bibcode%20desc&p_=0))
+* [[이형목 Lee, Hyung-Mok]] (19??-20??) ([ADS](https://ui.adsabs.harvard.edu/search/?q=author%3A%22Lee%2C+Hyung-Mok%22%2C+property%3Arefereed%2C+database%3Aastronomy))
+* [[이명균 Lee, Myung-Gyoon]] (19??-20??) ([ADS](https://ui.adsabs.harvard.edu/search/?q=author%3A%22Lee%2C+Myung-Gyoon%22%2C+property%3Arefereed%2C+database%3Aastronomy))
+* [[박용선 Park, Yong-Sun]] (19??-20??) ([ADS](https://ui.adsabs.harvard.edu/search/?q=author%3A%22park%2C+yong-sun%22%2C+property%3Arefereed%2C+database%3Aastronomy))
+* [[채종철 Chae, Jongchul]] (19??-20??) ([ADS](https://ui.adsabs.harvard.edu/search/?q=author%3A%22chae%2C+jongchul%22%2C+property%3Arefereed%2C+database%3Aastronomy))
+* [[임명신 Im, Myungshin]] (19??-20??) ([ADS](https://ui.adsabs.harvard.edu/search/?q=author%3A%22im%2C+myungshin%22%2C+property%3Arefereed%2C+database%3Aastronomy))
+* [[김웅태 Kim, Woong-Tae]] (19??-20??) ([ADS](https://ui.adsabs.harvard.edu/search/?q=author%3A%22kim%2C+woong-tae%22%2C+property%3Arefereed%2C+database%3Aastronomy))
+* [[이정훈 Lee, Jounghun]] (19??-20??) ([ADS](https://ui.adsabs.harvard.edu/search/?q=author%3A%22Lee%2C+Jounghun%22%2C+property%3Arefereed%2C+database%3Aastronomy))
+* [[우종학 Woo, Jong-Hak]] (19??-20??) ([ADS](https://ui.adsabs.harvard.edu/search/?q=author%3A%22Woo%2C+jong-hak%22%2C+property%3Arefereed%2C+database%3Aastronomy))
+* [[이시구로 마사테루 Ishiguro, Masateru]] (19??-20??) ([ADS](https://ui.adsabs.harvard.edu/search/?q=author%3A%22Ishiguro%2C+Masateru%22%2C+property%3Arefereed%2C+database%3Aastronomy))
+* [[트리페 사샤 Trippe, Sascha]] (19??-20??) ([ADS](https://ui.adsabs.harvard.edu/search/?q=author%3A%22Trippe%2C+Sascha%22%2C+property%3Arefereed%2C+database%3Aastronomy))
+* [[윤성철 Yoon, Sung-Chul]] (19??-20??) ([ADS](https://ui.adsabs.harvard.edu/search/?q=author%3A%22yoon%2C+sungchul%22%2C+property%3Arefereed%2C+database%3Aastronomy))
+* [[황호성 Hwang, Ho Seong]] (2021-????) ([ADS](https://ui.adsabs.harvard.edu/search/?q=author%3A%22Hwang%2C+Ho+Seong%22%2C+property%3Arefereed%2C+database%3Aastronomy))
