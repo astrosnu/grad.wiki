@@ -31,12 +31,7 @@
 현재 박사과정 학생 4명이 속해 있습니다. 일주일에 한 번씩 팀미팅을 통해 각자 연구한 것을 발표하고 토론하는 시간을 갖습니다.
 
 
-<details><summary>사진 (click) </summary>
-<p>
-
-
+# 사진 
 ## 교수님 홈페이지
 <img src="https://user-images.githubusercontent.com/17214293/109919526-21774700-7cfc-11eb-8438-00e04ec48b91.jpeg" alt="image" width="300"/>
 
-</p>
-</details>
