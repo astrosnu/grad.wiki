@@ -1,4 +1,7 @@
-# CV
+[홈페이지](http://astro.snu.ac.kr/~mglee/)
+ 
+<details><summary>Short CV (click) </summary>
+<p>
 
 ## Education
 * Ph.D. in Astronomy, University of Washington,(Seattle, USA) 1990
@@ -10,6 +13,9 @@
 * 1993-present: Professor in Astronomy, Seoul National University
 * 2002-2002: Visiting investigator (Space Telescope Science Institute, Baltimore, USA)
 * 2002-2004: Visiting investigator (Department of Terrestrial Magnetism, Carnegie Institute of Washington, Washington D.C., USA)  
+
+</p>
+</details>
 
 # 팀 설명
 
