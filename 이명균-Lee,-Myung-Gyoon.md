@@ -29,8 +29,8 @@
 
 ## 교수님 홈페이지
 <img src="https://drive.google.com/uc?export=view&id=1FhfCkuQVeAvZ6nd8CLz35vGR4o9RSknZ" alt="image" width="300"/>
-<img src="https://user-images.githubusercontent.com/17214293/109919136-854d4000-7cfb-11eb-98a1-eea9f9f87862.gif" alt="image" width="300"/>
+<img src="https://drive.google.com/uc?export=view&id=1Y39CfEHDDUAjdhaOEwJM7JEgiM0TQzGa" alt="image" width="300"/>
 
 ## 2011년 가을 한라산 가을등반
-<img src="https://user-images.githubusercontent.com/17214293/109918853-0526da80-7cfb-11eb-9179-a06e35cd358d.jpeg" alt="mglee_2011xx" width="500"/>
+<img src="https://drive.google.com/uc?export=view&id=13M5iYPBepEOX_yJIEHAqitWsyrxOTpcF" alt="mglee_2011xx" width="500"/>
 
