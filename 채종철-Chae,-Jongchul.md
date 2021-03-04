@@ -20,22 +20,8 @@
 [FISS 홈페이지](http://fiss.snu.ac.kr)
 
 
-# 사진 
-## 교수님 홈페이지
+# 대표사진 
 2012-04-19
-<img src="https://drive.google.com/uc?export=view&id=1XQRbAaOcgfypmC7_sXcFu3Fzdy9Zu8_v" alt="image" width="300"/>
-2012-02-01
-<img src="https://drive.google.com/uc?export=view&id=17cem1AMmhSRzsin3bxNoNoy2b1r1Q4Mp" alt="image" width="300"/>
-2010-11-03
-<img src="https://drive.google.com/uc?export=view&id=1d0ObpUJ-POrAhK8lKYVgDc1QagB4v4BG" alt="image" width="300"/>
-2008-11-06
-<img src="https://drive.google.com/uc?export=view&id=1YzCNrjjz1Cw-iYfdxl1gI2-5tXZm_jK-" alt="image" width="300"/>
-2007-10-31
-<img src="https://drive.google.com/uc?export=view&id=18B26QFioI25rQteHPiaVspaaSixwJK1L" alt="image" width="300"/>
-2006-11-17
-<img src="https://drive.google.com/uc?export=view&id=1tOaFoWc9F4P82F73wqVT0NtveSlapCAn" alt="image" width="300"/>
-2005-10-31
-<img src="https://drive.google.com/uc?export=view&id=19lLV8_kjDtXrqJ7mwRSBCnKa_5mRcIaM" alt="image" width="300"/>
-2004-10-22
-<img src="https://drive.google.com/uc?export=view&id=1Ux_aI_cPwCza7ueN14iU-Pe4UoYzIZkJ" alt="image" width="300"/>
+
+![](https://lh3.googleusercontent.com/0KfI4-HP7RQ1VxdA-8k6ziOjodI_GTd0S8Gq1saBbS2ZMeF1_3BJ0ktNTKzeXtAk-9YkXFQtKeDIzxzcrlSirQViSx9UcAR6lB7UouS3h5NuonY6E1NB38vF_ONDrBEk4WCS3i0o0wJgSn_YNGzR5akyU0xGV8SlVazaIDm-AWWdF-8JEgl-b62_4VhJ6P04I-9-Bz7nrK202ijgKroU1swXYoRx8IBn4EMLmSeag-Jbf39X7TS8IThZzftG62EtI6CYlpHCUscVqgJ-KzKsYtuOfHcA0wy7ttU8fmazLEUZiEXa5TFFIEYFYLNbKx0iYxKCI7uHI8c07_2pQgqbIcs9jTdI2h0PnQKSTSs2wKBRG5w74lpsasrBvaNxw5of_66dWrtNNRmemErws30OZ_Edn8oLKkf_wBp2eYhNxmYa4yHMS_-d7kz2C0dyB1iZQ_ceyP5fULZ6HRAN-bmT5yum5ib_zoOOeJjEdaklPrHCqMtLvuBkXcROplkB3y-HEVw_D91TZklfPt-gX9oVuaca3kKRNj-QE014JzaJpK5224YBaaIYCiDVHRaIyFXdsgk1McXND-hvgo2s1R6xZIF0se1ImY1vkGW92a9SlDcHdFvNuWu_7IdeAOCj7Sn-cUkKuITupARuy-BRZOxrja6eXj0qt_SU-_hFS4TzdDhMIQSj6wWaAW6_pxuM=w1424-h947-no?authuser=2)
 
