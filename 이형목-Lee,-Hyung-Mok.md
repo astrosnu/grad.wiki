@@ -32,6 +32,8 @@
 
 
 # 사진 
-## 교수님 홈페이지
-<img src="https://drive.google.com/uc?export=view&id=1COwyhRK5nGZ51lGn85w2_AJS_eZGs2FA" alt="image" width="300"/>
+
+교수님 홈페이지
+
+<img src="https://lh3.googleusercontent.com/9CrCHdF7sMzsUm_o_zR8DQYV1HP1Arx2sxeVdXkH3uj4jwjxVtUg6ycyAppBi9NNH_LY5IqRIFq2f1B21NhWiXoFeY0W1ZanvgjE0nWE1pLAUXkuvdhwbDpVTjbCffixGMPUiwM2RZLO-_jbiY7b3LSdGh6D1bku_6TGl_m2nN8BSXpIo3sbQVo0neXdKxOt-lEwnj4YfN7H_fOevTHErHNEfNBSk5RupcOX-2m5Hi87_h0uwlSUa58ZIU95ywHCQ5yKbM4DNcLYWl5AncukV0Z_09AXJNB65GIclpmD1EngYrlRSpRoQ-19f867WyK8OYsOdOoxPztYFMR1zY_p_EYu0X5D_rnGuyAQjACEc-g7oT8pQ2JZ8WBpb2gXwHUnKGNXcc8xEeHcuKPz4b6Tpko2sp-CfMi3BvfCqa4n3hYcdivwBZ97AAP2up_lOBnqGMZXeus2Ajh1vQXQseNMg6KAll_KsxtakZZOUvE34op56ijiiEzVaK1xbYRbl4S_NjZRCtGx4BDJkxIX9FHrpyXLiNh4v1h9qr1-kOuUxghoekUpmLL-YaeXEGwBHEIbm4-kJ7_MYexcnt3ciNbfXf_y2VIv7JwpT-uI2lgNmRiatSU30Yf0mzTYrkaq-R_Ozxrz_kpAHlz8kgmt9u3v-bDxhBnWDFN2ARyKS5ugfRr-Tujb5rxXPC12oRso=w256-h265-no?authuser=2" alt="image" width="300"/>
 
