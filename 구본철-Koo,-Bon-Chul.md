@@ -18,18 +18,13 @@
 
 2014년 3월 기준으로 팀 구성원은 구본철 교수님을 비롯해 박사 과정생 6명으로 이루어져 있습니다. 우리 팀은 연구 및 학업 상담을 위해 주 1회 정도로 교수님과 개별면담을 가지고 있고, 팀원들과의 연구교류 및 토의를 위해 월 1회 정도 팀 미팅을 가지고 있습니다.
 
-<details><summary>사진 (click) </summary>
-<p>
-
+# 사진
 
 ## 교수님 홈페이지
 <img src="https://user-images.githubusercontent.com/17214293/109919513-1b816600-7cfc-11eb-9b71-7c4b515e29ef.gif" alt="image" width="500"/>
-
 
 
 ## 2011년 가을 제주도
 
 <img src="https://user-images.githubusercontent.com/17214293/109917644-048d4480-7cf9-11eb-8aa3-072664b8f174.jpeg" alt="bckoo_2011xxxx" width="500"/>
 
-</p>
-</details>
