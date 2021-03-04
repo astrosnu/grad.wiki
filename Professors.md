@@ -6,23 +6,41 @@
 
 
 # Professors
+* [모든 팀 사진 모아보기](https://drive.google.com/drive/folders/1UhxNcWt5I88HeJAGfS4hNRt_tC7drasP?usp=sharing)
+* FIXME: 이 내용을 sheet로 정리해두어야 향후 업데이트가 편할 것 같은데 (재직중인 교수만 표시하기 등) md 포맷 & 위키의 특성상 적당한 방법이 생각나지 않음..
 
-한국어 성명, 영문 full name, 재직연도. 클릭하면 해당 페이지로 이동. 
+신임교수가 가장 위에 옴. 한국어 성명, 영문 full name, 재직연도. 클릭하면 해당 페이지로 이동.
+
 ADS는 ``author: "Last, First", database:astronomy, property:refereed`` 검색결과 페이지. (한국인 성은 동성이 많아 다른 사람 것이 섞여있을 수 있음)
 
-* [[구본철 Koo, Bon-Chul]] (19??-20??) ([ADS](https://ui.adsabs.harvard.edu/search/q=author%3A%22Koo%2C%20bon-chul%22%2C%20database%3Aastronomy%2C%20property%3Arefereed&sort=date%20desc%2C%20bibcode%20desc&p_=0))
-* [[이형목 Lee, Hyung-Mok]] (19??-20??) ([ADS](https://ui.adsabs.harvard.edu/search/?q=author%3A%22Lee%2C+Hyung-Mok%22%2C+property%3Arefereed%2C+database%3Aastronomy))
-* [[이명균 Lee, Myung-Gyoon]] (19??-20??) ([ADS](https://ui.adsabs.harvard.edu/search/?q=author%3A%22Lee%2C+Myung-Gyoon%22%2C+property%3Arefereed%2C+database%3Aastronomy))
-* [[박용선 Park, Yong-Sun]] (19??-20??) ([ADS](https://ui.adsabs.harvard.edu/search/?q=author%3A%22park%2C+yong-sun%22%2C+property%3Arefereed%2C+database%3Aastronomy))
-* [[채종철 Chae, Jongchul]] (19??-20??) ([ADS](https://ui.adsabs.harvard.edu/search/?q=author%3A%22chae%2C+jongchul%22%2C+property%3Arefereed%2C+database%3Aastronomy))
-* [[임명신 Im, Myungshin]] (19??-20??) ([ADS](https://ui.adsabs.harvard.edu/search/?q=author%3A%22im%2C+myungshin%22%2C+property%3Arefereed%2C+database%3Aastronomy))
-* [[김웅태 Kim, Woong-Tae]] (19??-20??) ([ADS](https://ui.adsabs.harvard.edu/search/?q=author%3A%22kim%2C+woong-tae%22%2C+property%3Arefereed%2C+database%3Aastronomy))
-* [[이정훈 Lee, Jounghun]] (19??-20??) ([ADS](https://ui.adsabs.harvard.edu/search/?q=author%3A%22Lee%2C+Jounghun%22%2C+property%3Arefereed%2C+database%3Aastronomy))
-* [[우종학 Woo, Jong-Hak]] (19??-20??) ([ADS](https://ui.adsabs.harvard.edu/search/?q=author%3A%22Woo%2C+jong-hak%22%2C+property%3Arefereed%2C+database%3Aastronomy))
-* [[이시구로 마사테루 Ishiguro, Masateru]] (19??-20??) ([ADS](https://ui.adsabs.harvard.edu/search/?q=author%3A%22Ishiguro%2C+Masateru%22%2C+property%3Arefereed%2C+database%3Aastronomy))
-* [[트리페 사샤 Trippe, Sascha]] (19??-20??) ([ADS](https://ui.adsabs.harvard.edu/search/?q=author%3A%22Trippe%2C+Sascha%22%2C+property%3Arefereed%2C+database%3Aastronomy))
-* [[윤성철 Yoon, Sung-Chul]] (19??-20??) ([ADS](https://ui.adsabs.harvard.edu/search/?q=author%3A%22yoon%2C+sungchul%22%2C+property%3Arefereed%2C+database%3Aastronomy))
-* [[황호성 Hwang, Ho Seong]] (2021-????) ([ADS](https://ui.adsabs.harvard.edu/search/?q=author%3A%22Hwang%2C+Ho+Seong%22%2C+property%3Arefereed%2C+database%3Aastronomy))
+## 현직
+* **[[황호성 Hwang, Ho Seong]]** (2021.03-????) ([ADS](https://ui.adsabs.harvard.edu/search/?q=author%3A%22Hwang%2C+Ho+Seong%22%2C+property%3Arefereed%2C+database%3Aastronomy))
+* **[[윤성철 Yoon, Sung-Chul]]** (2013.03-20??) ([ADS](https://ui.adsabs.harvard.edu/search/?q=author%3A%22yoon%2C+sungchul%22%2C+property%3Arefereed%2C+database%3Aastronomy))
+* **[[트리페 사샤 Trippe, Sascha]]** (2011.03-20??) ([ADS](https://ui.adsabs.harvard.edu/search/?q=author%3A%22Trippe%2C+Sascha%22%2C+property%3Arefereed%2C+database%3Aastronomy))
+* **[[우종학 Woo, Jong-Hak]]** (2009.09-20??) ([ADS](https://ui.adsabs.harvard.edu/search/?q=author%3A%22Woo%2C+jong-hak%22%2C+property%3Arefereed%2C+database%3Aastronomy))
+* **[[이시구로 마사테루 Ishiguro, Masateru]]** (2007.09-2008.08 & 2009.09-20??) ([ADS](https://ui.adsabs.harvard.edu/search/?q=author%3A%22Ishiguro%2C+Masateru%22%2C+property%3Arefereed%2C+database%3Aastronomy); BK21 연구교수 후 조교수 임용)
+* **[[이정훈 Lee, Jounghun]]** (2005.08-20??) ([ADS](https://ui.adsabs.harvard.edu/search/?q=author%3A%22Lee%2C+Jounghun%22%2C+property%3Arefereed%2C+database%3Aastronomy))
+* **[[김웅태 Kim, Woong-Tae]]** (2003.12-20??) ([ADS](https://ui.adsabs.harvard.edu/search/?q=author%3A%22kim%2C+woong-tae%22%2C+property%3Arefereed%2C+database%3Aastronomy))
+* **[[임명신 Im, Myungshin]]** (2003.09-20??) ([ADS](https://ui.adsabs.harvard.edu/search/?q=author%3A%22im%2C+myungshin%22%2C+property%3Arefereed%2C+database%3Aastronomy))
+* **[[채종철 Chae, Jongchul]]** (2003.08-20??) ([ADS](https://ui.adsabs.harvard.edu/search/?q=author%3A%22chae%2C+jongchul%22%2C+property%3Arefereed%2C+database%3Aastronomy))
+* **[[박용선 Park, Yong-Sun]]** (1999.09-20??) ([ADS](https://ui.adsabs.harvard.edu/search/?q=author%3A%22park%2C+yong-sun%22%2C+property%3Arefereed%2C+database%3Aastronomy))
+* **[[이형목 Lee, Hyung-Mok]]** (1998.09-20??) ([ADS](https://ui.adsabs.harvard.edu/search/?q=author%3A%22Lee%2C+Hyung-Mok%22%2C+property%3Arefereed%2C+database%3Aastronomy))
+* **[[이명균 Lee, Myung-Gyoon]]** (1993.08-20??) ([ADS](https://ui.adsabs.harvard.edu/search/?q=author%3A%22Lee%2C+Myung-Gyoon%22%2C+property%3Arefereed%2C+database%3Aastronomy))
+* **[[구본철 Koo, Bon-Chul]]** (1992.02-20??) ([ADS](https://ui.adsabs.harvard.edu/search/q=author%3A%22Koo%2C%20bon-chul%22%2C%20database%3Aastronomy%2C%20property%3Arefereed&sort=date%20desc%2C%20bibcode%20desc&p_=0))
+
+## 전직
+* [[아리모토 노부오 Arimoto, Nobuo]] (2017.05-) ([ADS](); Brain Pool 초빙과학기술자)
+* [[이정우]] (2015.05-2016.02 & 2017.03-2017.12) ([ADS](); BK21 연구교수, Brain Pool 초빙과학기술자)
+* [[Galazutdinov, Gazinur]] (2008.12-2010.05) ([ADS](); BK21 연구교수)
+* [[김홍서]] (2003.02-2005.08) ([ADS](); BK21 연구교수)
+* [[Jinming Bai]] (2001.11-2004.03) ([ADS](); BK21 연구교수)
+* [[박수종]] (1998.09-2002.12 사임 - 경희대학교) ([ADS]())
+* [[박창범]] (1992.02-2003.08 사임 - 고등과학원) ([ADS]())
+* [[민영기]] (1982.03-1988.08 사임 - 경희대학교) ([ADS]())
+* [[이상각]] (1980.12-2013.02 명예퇴임) ([ADS]())
+* [[이시우]] (1980.02-1998.06 명예퇴임) ([ADS]())
+* [[홍승수]] (1978.05-2009.08 명예퇴임) ([ADS]())
+* [[윤홍식]] (1975.03-2003.02 퇴임) ([ADS]())
+* [[현정준]] (1958.03-1992.02 정년퇴임) ([ADS]())
 
 
-[모든 팀 사진 모아보기](https://drive.google.com/drive/folders/1UhxNcWt5I88HeJAGfS4hNRt_tC7drasP?usp=sharing)
