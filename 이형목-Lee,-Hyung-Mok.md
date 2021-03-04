@@ -1,9 +1,37 @@
-이형목 교수님 팀은 Infrared Astronomy, N-body particle simulation, Gravitational-Wave 등 매우 다양한 주제들을 연구하고 있습니다. (일반천문학 팀으로 불린다는)
+[홈페이지](http://astro.snu.ac.kr/~hmlee/)
 
-* **Infrared Astronomy**
-  * AKARI Space Telescope: 이형목 교수님은 한국 적외선 천문학 연구의 수장을 수년간 맡아 오셨고 지난 10년 가까이 일본의 AKARI 우주적외선망원경 일에 한국측의 리더를 맡고 계십니다. 그 중 Large Area survey 중 하나인 황도북극(NEP)관측 데이터 처리 분석을 하고 계시며 NEP 데이터는 Deep과 Wide 두 가지로 구분되는데, Deep은 일본, Wide는 한국이 맡아서 일하고 있습니다.
-  * CIB (Cosmic Infrared Background): 최초의 별은 아주 멀리 떨어져 있음에도 불구하고 오늘날의 별에 비해 더 무겁고 밝기 때문에, 적색편이 된 그들의 영향이 오늘날 적외선 영역에 그 흔적을 남길 것이라는 몇몇 이론 연구와 간접적인 관측결과들이 있습니다. 그런 흔적은, 적외선으로 본 하늘의 밝기나, 밝기의 요동으로 나타날 것 입니다. 따라서, 적외선 배경을 연구하는 것은 우주 초기 천체의 형성과, 진화를 연구하는데 중요하다고 할 수 있습니다.
-* **N-body Simulation**: 컴퓨터 시뮬레이션을 이용하여 많은 별들로 이루어진 다양한 천체의 역학적 진화를 연구합니다. 그 대상은 태양계부터 성단, 은하, 은하단 그리고 거대 구조까지 다양합니다. 최근에는 중력파의 중요한 대상인 compact binary formation에 대한 연구를 하고 있습니다.
-* **Gravitational-Wave**: 이형목 교수님은 앞으로 다가올 중력파 천문학시대를 개관 할 한국의 유일무이한 그룹인 한국중력파연구협력단 (Korea Gravitational-Wave Group, KGWG)의 단장님입니다. 아인슈타인의 일반상대론이 예견한 중력파의 존재에 대해 실제로 국제 중력파 연구기관(LSC:LIGO/VIRGO Scientific Collaboration)과 MOU를 체결하여 중력파 파형 Data분석, 후속광학관측 등의 연구를 하고있습니다.
+<details><summary>Short CV (click) </summary>
+<p>
 
-현재 박사과정 학생 4명이 속해 있습니다. 일주일에 한 번씩 팀미팅을 통해 각자 연구한 것을 발표하고 토론하는 시간을 갖습니다.
+* B.S. (Astronomy), Seoul National University, 1979
+* M.S. (Astronomy), Seoul National University, 1981
+* Ph.D. (Astronomy), Princeton University, 1986
+* Research Fellow, Canadian Institute for Theoretical Astrophysics, University of Toronto (1986-1989)
+* Pusan National University (Professor), Pusan, Korea, (1989-1998)
+* Visiting Research Physicist, ITP, University of California, Santa Barbara (1993)
+*  Professor, Department of Astronomy, Seoul National University (1998-present)
+* Awards and Prizes
+  * John Polanyi Prize, 1988, Government of Ontario, Canada
+  * National Medal of Science and Technology, 2010, Government of Korea
+  * Alexander von Humboldt Research Award, 2013, Homboldt Foundation, Germany
+
+</p>
+</details>
+
+# 팀 설명
+
+이명균 교수님 팀은 관측 우주론 (Observational Cosmology, Obs.Cos.) 팀으로, 오랜 기간 동안 천문학과 대학원에서 가장 규모가 큰 팀 중 하나였으나 현재는 규모가 점점 줄어드는 추세에 접어들었습니다. 인자한 미소와 따뜻한 마음을 보여주시는 이명균 선생님의 지도 아래 2018년 3월 현재, 2명1명의 박사 과정생, 4명3명의 통합 과정생, 1명의 석사 과정생이 모여 연구하고 있습니다.
+
+관측 우주론 팀의 연구 분야는 1) 가까운 은하들 안의 AGB/RGB 별 2) 우리 은하의 산개성단/구상성단 3) 외부 은하와 은하단의 성단계 4) 외부 은하의 HII region/초신성잔해 5) 막대 은하의 형성과 진화 6) 은하 진화와 은하 환경의 관계 7) 다양한 환경에서 활동성 은하핵 특성 8) TRGB 방법을 통한 허블상수 측정 9) 은하단 안의 초거대 왜소은하(Ultra-diffuse Galaxies) 등으로 관측 우주론을 광범위하게 아우르고 있습니다. 이러한 주제에 대하여 다양한 파장에서 얻은 측광 자료 분석과 보조적으로 분광 자료 분석을 통해 연구를 수행하고 있습니다.
+
+관측 우주론 팀은 천문학과 대학원에서 팀 활동이 가장 활발한 팀입니다. 일단 매주 4시간(ㅎㄷㄷ)에 이르는 팀 미팅을 통해 서로의 연구에 대한 열정적인 토론이 이루어집니다. 2018년 현재는 다행히도(?) 3시간 이내로 비교적 짧은 팀 미팅이 매주 금요일에 진행되고 있습니다. 교수님과 학생들은 수시로 면담을 통해 연구 진행 상황을 논의하고, 졸업한 선배들과도 skype 등을 이용해 지속적인 토의 시간을 같습니다. 또한, 1년에 한 두 차례 팀 워크샵을 개최하여 열띤 토론과 함께 아름다운 강산 (ex. 지리산, 설악산, 호명산, 울릉도, 제주도) 곳곳을 누비며 호연지기를 기르기도 합니다. 특히 등산에 있어서는 교수님의 지도 아래 모두가 달인이 되어가고 있습니다. 전국 명산들의 최고봉을 오르며 심신을 다스리며 팀워크를 다지고, 연구 의욕을 불사릅니다. 또한 정기적인 회식 (교수님 피셜 한 달에 한 번을 목표로) 으로 팀 구성원들 사이의 돈독한 정을 자랑하기도 합니다. 조금 더 자세한 정보는 [관측 우주론 팀 홈페이지](http://astro.snu.ac.kr/~obscos), [이명균 교수님의 홈페이지](http://astro.snu.ac.kr/~mglee)를 통해 확인할 수 있었으나, 현재는 페이지를 찾을 수 없거나 정보들이 오래되어 별 도움이 되지 않습니다.
+
+<details><summary>사진 (click) </summary>
+<p>
+
+
+## 교수님 홈페이지
+<img src="https://user-images.githubusercontent.com/17214293/109919526-21774700-7cfc-11eb-8438-00e04ec48b91.jpeg" alt="image" width="300"/>
+
+</p>
+</details>
