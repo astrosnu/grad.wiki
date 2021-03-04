@@ -3,6 +3,40 @@
 <details><summary>Short CV (click) </summary>
 <p>
 
+1. Educational Background
+  * 1996 March, Bachelor of Science, Kobe University
+  * 1998 March, Master of Science, Kobe University
+  * 2000 March, Doctor of Science, Kobe University
+
+2. Professional Experience
+  * 2000 January - 2001 March
+    * JSPS(Japan Society for the Promotion of Science) Research fellow, Kobe University
+  * 2001 April - 2003 March
+    * Researcher of MUSES-C mission, ISAS
+  * 2003 April - 2005 March
+    * JSPS Research fellow, Department of Infrared Astrophysics, ISAS
+  * 2005 April - 2006 January
+    * JSPS Research fellow, Department of Planetary Science, ISAS
+  * 2006 February - 2007 August
+    * JSPS Researcher fellow, Astronomy program, Seoul National University
+  * 2007 September - 2008 August
+    * BK21 professor, Department of Physics and Astronomy, Seoul National University
+  * 2008 September - 2009 August
+    * Researcher, National Astronomical Observatory of Japan
+  * 2009 September - 2013 August
+    * Assistant Professor, Department of Physics and Astronomy, Seoul National University
+  * 2013 September - 2018 August
+    * Associate Professor, Department of Physics and Astronomy, Seoul National University
+  * 2018 September - present
+    * Professor, Department of Physics and Astronomy, Seoul National University
+
+Also,
+* 2004 January- 2005 May
+  * University of Hawaii, Visiting Astronomer
+* 2013 September- 2014 April
+  * UCLA, Visiting Scholar
+* 2014 May - 2014 July
+  * Paris Observatory, Visiting Astronomer
 
 </p>
 </details>
