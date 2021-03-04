@@ -1,4 +1,4 @@
-[홈페이지](http://astro.snu.ac.kr/~chae/)
+[홈페이지](http://astro.snu.ac.kr/~ishiguro/)
 
 <details><summary>Short CV (click) </summary>
 <p>
