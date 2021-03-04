@@ -1,0 +1,9 @@
+이형목 교수님 팀은 Infrared Astronomy, N-body particle simulation, Gravitational-Wave 등 매우 다양한 주제들을 연구하고 있습니다. (일반천문학 팀으로 불린다는)
+
+* **Infrared Astronomy**
+  * AKARI Space Telescope: 이형목 교수님은 한국 적외선 천문학 연구의 수장을 수년간 맡아 오셨고 지난 10년 가까이 일본의 AKARI 우주적외선망원경 일에 한국측의 리더를 맡고 계십니다. 그 중 Large Area survey 중 하나인 황도북극(NEP)관측 데이터 처리 분석을 하고 계시며 NEP 데이터는 Deep과 Wide 두 가지로 구분되는데, Deep은 일본, Wide는 한국이 맡아서 일하고 있습니다.
+  * CIB (Cosmic Infrared Background): 최초의 별은 아주 멀리 떨어져 있음에도 불구하고 오늘날의 별에 비해 더 무겁고 밝기 때문에, 적색편이 된 그들의 영향이 오늘날 적외선 영역에 그 흔적을 남길 것이라는 몇몇 이론 연구와 간접적인 관측결과들이 있습니다. 그런 흔적은, 적외선으로 본 하늘의 밝기나, 밝기의 요동으로 나타날 것 입니다. 따라서, 적외선 배경을 연구하는 것은 우주 초기 천체의 형성과, 진화를 연구하는데 중요하다고 할 수 있습니다.
+* **N-body Simulation**: 컴퓨터 시뮬레이션을 이용하여 많은 별들로 이루어진 다양한 천체의 역학적 진화를 연구합니다. 그 대상은 태양계부터 성단, 은하, 은하단 그리고 거대 구조까지 다양합니다. 최근에는 중력파의 중요한 대상인 compact binary formation에 대한 연구를 하고 있습니다.
+* **Gravitational-Wave**: 이형목 교수님은 앞으로 다가올 중력파 천문학시대를 개관 할 한국의 유일무이한 그룹인 한국중력파연구협력단 (Korea Gravitational-Wave Group, KGWG)의 단장님입니다. 아인슈타인의 일반상대론이 예견한 중력파의 존재에 대해 실제로 국제 중력파 연구기관(LSC:LIGO/VIRGO Scientific Collaboration)과 MOU를 체결하여 중력파 파형 Data분석, 후속광학관측 등의 연구를 하고있습니다.
+
+현재 박사과정 학생 4명이 속해 있습니다. 일주일에 한 번씩 팀미팅을 통해 각자 연구한 것을 발표하고 토론하는 시간을 갖습니다.
