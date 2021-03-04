@@ -33,5 +33,5 @@
 
 # 사진 
 ## 교수님 홈페이지
-<img src="https://user-images.githubusercontent.com/17214293/109919526-21774700-7cfc-11eb-8438-00e04ec48b91.jpeg" alt="image" width="300"/>
+<img src="https://drive.google.com/uc?export=view&id=1COwyhRK5nGZ51lGn85w2_AJS_eZGs2FA" alt="image" width="300"/>
 
